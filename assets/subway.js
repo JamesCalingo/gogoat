@@ -881,13 +881,13 @@ const stations = [
         "destination_0": "Cleveland Circle",
         "destination_1": "Government Center"
     },
-    {
-        "name": "Fairbanks Street",
-        "id": "place-fbkst",
-        "line": "Green-C",
-        "destination_0": "Cleveland Circle",
-        "destination_1": "Government Center"
-    },
+    // {
+    //     "name": "Fairbanks Street",
+    //     "id": "place-fbkst",
+    //     "line": "Green-C",
+    //     "destination_0": "Cleveland Circle",
+    //     "destination_1": "Government Center"
+    // },
     {
         "name": "Washington Square",
         "id": "place-bcnwa",
