@@ -846,13 +846,13 @@ const stations = [
         "destination_0": "Cleveland Circle",
         "destination_1": "Government Center"
     },
-    {
-        "name": "Kent Street",
-        "id": "place-kntst",
-        "line": "Green-C",
-        "destination_0": "Cleveland Circle",
-        "destination_1": "Government Center"
-    },
+    // {
+    //     "name": "Kent Street",
+    //     "id": "place-kntst",
+    //     "line": "Green-C",
+    //     "destination_0": "Cleveland Circle",
+    //     "destination_1": "Government Center"
+    // },
     {
         "name": "Saint Paul Street",
         "id": "place-stpul",

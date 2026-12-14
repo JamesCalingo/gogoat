@@ -1128,15 +1128,6 @@
     "destination_1": "Government Center"
   },
   {
-    "name": "Kent Street",
-    "type": "subway",
-    "alt_name": ["Kent St", "Kent"],
-    "id": "place-kntst",
-    "line": "Green-C",
-    "destination_0": "Cleveland Circle",
-    "destination_1": "Government Center"
-  },
-  {
     "name": "Saint Paul Street",
     "type": "subway",
     "alt_name": [
